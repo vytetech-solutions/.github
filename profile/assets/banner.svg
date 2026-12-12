@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="VyteTech Solutions — Tecnologia estratégica para negócios digitais">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101F32"/><stop offset="1" stop-color="#22486C"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#21BCCE"/><stop offset="1" stop-color="#3DDC97"/></linearGradient>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#35D2E4" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="310" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="310" rx="18" fill="url(#grid)"/>
+<path d="M860 0L1200 0V310H1040L902 165Z" fill="#21BCCE" opacity=".075"/>
+<g fill="none" stroke="url(#accent)" stroke-width="3" opacity=".65"><path d="M981 52l117 68-117 68-117-68z"/><path d="M864 120v81l117 68 117-68v-81M981 188v81"/><circle cx="981" cy="52" r="5" fill="#35D2E4"/><circle cx="1098" cy="120" r="5" fill="#35D2E4"/><circle cx="981" cy="269" r="5" fill="#3DDC97"/></g>
+<rect x="60" y="51" width="44" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="60" y="91" font-family="Montserrat, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="4" fill="#35D2E4">SOFTWARE HOUSE · BRASIL</text>
+<text x="55" y="163" font-family="Montserrat, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-3" fill="#FFFFFF">Vyte<tspan fill="#35D2E4">Tech</tspan></text>
+<text x="61" y="200" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="6" fill="#FFFFFF">SOLUTIONS</text>
+<text x="61" y="254" font-family="Open Sans, Arial, sans-serif" font-size="25" fill="#DDEEF6">Tecnologia estratégica para negócios digitais.</text>
+</svg>
