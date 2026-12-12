@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vytetech-solutions/.github/main/profile/assets/banner.svg" alt="VyteTech Solutions — Tecnologia estratégica para negócios digitais" width="100%"/>
+<img src="https://raw.githubusercontent.com/vytetech-solutions/.github/main/profile/assets/banner-v4.svg" alt="VyteTech Solutions — Tecnologia estratégica para negócios digitais" width="100%"/>
 
 [![Website](https://img.shields.io/badge/Website-22486C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vytetech.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-22486C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/vytetech/)
@@ -20,14 +20,6 @@
 | **Automação e IA aplicada** | Redução de retrabalho e apoio inteligente à execução de processos. |
 | **Arquitetura de software e cloud** | Estrutura técnica planejada para segurança, manutenção e crescimento. |
 | **Consultoria tecnológica** | Diagnóstico de necessidades, planejamento e evolução de soluções. |
-
-## Ecossistema VyteTech
-
-| Solução | Finalidade |
-| :--- | :--- |
-| [VyteCRM](https://crm.vytetech.com) | Gestão comercial e relacionamento com clientes. |
-| [Platform API](https://api.vytetech.com) | Camada de serviços e integrações da VyteTech. |
-| [Status Page](https://status.vytetech.com) | Transparência sobre a disponibilidade dos serviços. |
 
 ## Nosso processo
 
